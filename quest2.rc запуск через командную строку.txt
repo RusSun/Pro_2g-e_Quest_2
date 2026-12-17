@@ -1,0 +1,25 @@
+brcc32.exe quest2.rc
+
+Microsoft Windows [Version 6.1.7601]
+(c) Корпорация Майкрософт (Microsoft Corp.), 2009. Все права защищены.
+
+F:\Программирование 14\программирование на kol14 part2\test2>brcc32.exe quest.rc
+
+Borland Resource Compiler  Version 5.40
+Copyright (c) 1990, 1999 Inprise Corporation.  All rights reserved.
+
+Error Could not open input file quest.rc
+
+Microsoft Windows [Version 6.1.7601]
+(c) Корпорация Майкрософт (Microsoft Corp.), 2009. Все права защищены.
+
+F:\Программирование 14\программирование на kol14 part2\test2>brcc32.exe quest2.r
+c
+Borland Resource Compiler  Version 5.40
+Copyright (c) 1990, 1999 Inprise Corporation.  All rights reserved.
+
+Error quest2.rc 4 3: Expecting resource name or resource type name
+
+F:\Программирование 14\программирование на kol14 part2\test2>
+
+
