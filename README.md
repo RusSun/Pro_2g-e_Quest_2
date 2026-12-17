@@ -9,6 +9,7 @@ https://www.sinref.ru/000_uchebniki/04600_raznie_9/640_Testy_po_sportivnomu_orie
 RusSun/Pro_2g-e_Quest_2
 #Preface
 RusSun created data: 10 июля 2026 в 13:56. (after test's)
+I created a version for taking the test on a computer.
 
 Standalone version.
 
