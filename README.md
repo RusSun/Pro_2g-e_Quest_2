@@ -25,7 +25,7 @@ Author of the tests: Morgunova, T. V. Training and control tests in orienteering
 
 In short# Quest_1: You can freely take orienteering tests. The author of the tests is T. V. Morgunova, 2008. It is 36t.
 
-#Windows installation: download the file https://github.com/RusSun/Pro_2g-e_Quest_1/blob/main/test.exe
+#Windows installation: download the file https://github.com/RusSun/Pro_2g-e_Quest_2/blob/main/test.exe
 Run and use as intended: “Take the test”.
 
 Start: click on the Triangle on the form, and the test will begin.
